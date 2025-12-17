@@ -1,0 +1,3 @@
+install:
+  - FILE="-Dfile=ffmpeg-kit-full-gpl-6.0.LTS.aar"
+  - mvn install:install-file $FILE -DgroupId=com.itfenbao -DartifactId=ffmpeg-kit -Dversion=1.0.0 -Dpackaging=aar -DpomFile=ffmpeg-kit-full-gpl-6.0.LTS.pom
